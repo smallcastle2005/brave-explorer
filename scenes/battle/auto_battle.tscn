@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://beyjd55juiq6h"]
+
+[ext_resource type="Script" uid="uid://b6omo08tdsar4" path="res://scripts/battle/auto_battle.gd" id="1"]
+
+[node name="AutoBattle" type="Control" unique_id=1637188342]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1")

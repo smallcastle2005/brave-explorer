@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://drpdgtdsm4dsw"]
+
+[ext_resource type="Script" uid="uid://y482v2bc5esa" path="res://scripts/main/Character_Select.gd" id="1"]
+[ext_resource type="Script" uid="uid://dblj6axhku11x" path="res://scripts/ui/Character_Select_Hbox_control.gd" id="2_2lnac"]
+[ext_resource type="Script" uid="uid://55wnrblbgpxm" path="res://scripts/ui/Character_Select_Charcaterbutton.gd" id="4_odicn"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vvj1n"]
+load_path = "res://.godot/imported/starling.png-66c149e62550d60bf43d74c0f8338617.ctex"
+
+[node name="CharacterSelect" type="Control" unique_id=1043639467]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Button" type="Button" parent="." unique_id=263142986]
+layout_mode = 0
+offset_left = 338.00006
+offset_top = 470.0
+offset_right = 410.00006
+offset_bottom = 501.0
+scale = Vector2(5.9652066, 4.0073514)
+text = "开始游戏"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2052811655]
+custom_minimum_size = Vector2(120, 160)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+alignment = 1
+script = ExtResource("2_2lnac")
+
+[node name="TextureButton" type="TextureButton" parent="HBoxContainer" unique_id=1637610218]
+layout_mode = 2
+texture_normal = SubResource("CompressedTexture2D_vvj1n")
+stretch_mode = 5
+script = ExtResource("4_odicn")

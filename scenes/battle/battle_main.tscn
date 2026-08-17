@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://4lcbihixw2jp"]
+
+[ext_resource type="Texture2D" uid="uid://ct2s323kouc4u" path="res://assets/sprites/characters/starling.png" id="1_v0gka"]
+
+[node name="Main" type="Node2D" unique_id=2117752416]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=540910725]
+format = 2
+
+[node name="Player" type="Node2D" parent="." unique_id=1877595513]
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1569605531]
+texture = ExtResource("1_v0gka")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1262032417]
+
+[node name="BackGround" type="TextureRect" parent="." unique_id=91704249]
+offset_right = 40.0
+offset_bottom = 40.0
